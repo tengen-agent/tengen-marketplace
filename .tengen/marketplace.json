@@ -1,0 +1,1370 @@
+{
+  "schemaVersion": 3,
+  "name": "tengen-marketplace",
+  "displayName": "Tengen Official Marketplace",
+  "repository": "https://github.com/tengen-agent/tengen-marketplace",
+  "minAppVersion": "0.1.0",
+  "abilities": [
+    {
+      "type": "plugin",
+      "slug": "feishu",
+      "name": "Feishu",
+      "description": "Use the official lark-cli and its built-in skills for Feishu documents, messages, calendars, Base, tasks and more.",
+      "version": "0.1.0",
+      "configVersion": 1,
+      "license": "Apache-2.0",
+      "author": "Tengen / Lark Suite",
+      "category": "Productivity",
+      "categoryI18n": {
+        "zh": "效率",
+        "en": "Productivity"
+      },
+      "tags": [
+        "feishu",
+        "lark",
+        "documents",
+        "calendar",
+        "base",
+        "tasks"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "飞书",
+            "description": "使用官方 lark-cli 及其内置 Skills 处理飞书文档、消息、日历、多维表格、任务等内容。",
+            "tags": [
+              "飞书",
+              "文档",
+              "日历",
+              "多维表格",
+              "任务"
+            ]
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/plugins/feishu"
+      },
+      "releases": [
+        {
+          "version": "0.1.0",
+          "minAppVersion": "0.1.0",
+          "pluginApiVersion": "^2.0.0",
+          "permissions": [
+            "ui.slot.ability-detail",
+            "shell.openExternal",
+            "agent.skills.control"
+          ],
+          "commands": [],
+          "artifact": {
+            "url": "https://github.com/tengen-agent/tengen-plugin-feishu/releases/download/v0.1.0/feishu-0.1.0.tengenpkg",
+            "sha256": "23166bb553e6de7ba48905b2a5b371019b600cf32623fdf364145e8f1f7b35c6"
+          }
+        }
+      ]
+    },
+    {
+      "type": "plugin",
+      "slug": "cli-proxy-api",
+      "name": "CLIProxyAPI",
+      "description": "Run a managed local gateway for Gemini CLI, Codex, Claude, Antigravity, Kimi and xAI accounts, then use its models in Tengen.",
+      "version": "0.1.0",
+      "configVersion": 1,
+      "license": "Apache-2.0",
+      "author": "Tengen / Router For Me",
+      "category": "Development",
+      "categoryI18n": {
+        "zh": "开发",
+        "en": "Development"
+      },
+      "tags": [
+        "models",
+        "oauth",
+        "gateway",
+        "gemini",
+        "codex",
+        "claude"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "CLIProxyAPI",
+            "description": "运行受管的本地模型网关，连接 Gemini CLI、Codex、Claude、Antigravity、Kimi 与 xAI 账号，并在 Tengen 中使用动态发现的模型。",
+            "tags": [
+              "模型",
+              "OAuth",
+              "网关",
+              "Gemini",
+              "Codex",
+              "Claude"
+            ]
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/plugins/cli-proxy-api"
+      },
+      "releases": [
+        {
+          "version": "0.1.0",
+          "minAppVersion": "0.1.0",
+          "pluginApiVersion": "^2.4.0",
+          "permissions": [
+            "ui.slot.ability-detail",
+            "ui.slot.workspace-view",
+            "storage.read",
+            "storage.write",
+            "shell.openExternal",
+            "models.manage",
+            "media.provider.register",
+            "network.fetch"
+          ],
+          "commands": [],
+          "artifact": {
+            "url": "https://github.com/tengen-agent/tengen-plugin-cli-proxy-api/releases/download/v0.1.0/cli-proxy-api-0.1.0.tengenpkg",
+            "sha256": "d9014b6c5360832936aeaf4b67cc2140a570377b201be3fbd196aefd787d6912"
+          }
+        }
+      ]
+    },
+    {
+      "type": "mcp",
+      "slug": "notion",
+      "name": "Notion",
+      "description": "Connect a Notion workspace with browser authorization, then search, read, create and update pages directly from Tengen.",
+      "version": "1.0.0",
+      "configVersion": 1,
+      "author": "Notion",
+      "category": "Productivity",
+      "categoryI18n": {
+        "zh": "效率",
+        "en": "Productivity"
+      },
+      "tags": [
+        "notion",
+        "notes",
+        "wiki",
+        "knowledge-base",
+        "oauth"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "Notion",
+            "description": "通过浏览器授权连接 Notion 工作区，之后可直接让 Tengen 搜索、读取、新建和更新页面。",
+            "tags": [
+              "Notion",
+              "笔记",
+              "知识库",
+              "工作区",
+              "授权"
+            ]
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/mcp/notion"
+      }
+    },
+    {
+      "type": "mcp",
+      "slug": "baizhi-agent-toolkit",
+      "name": "Baizhi Agent Toolkit",
+      "description": "Connect your Baizhi Cloud account to use the agent tools available to your key in Tengen, including web research and page extraction.",
+      "version": "1.0.1",
+      "configVersion": 1,
+      "author": "Tengen / Baizhi Cloud / @ct-jaryn",
+      "category": "Productivity",
+      "categoryI18n": {
+        "zh": "效率",
+        "en": "Productivity"
+      },
+      "tags": [
+        "baizhi",
+        "agent-tools",
+        "web-search",
+        "page-extraction",
+        "remote-mcp"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "百智云 Agent Toolkit",
+            "description": "用自己的百智云账号在 Tengen 中使用该密钥可访问的 Agent 工具，包括网页搜索与页面提取。",
+            "tags": [
+              "百智云",
+              "Agent 工具",
+              "网页搜索",
+              "页面提取",
+              "远端 MCP"
+            ]
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/mcp/baizhi-agent-toolkit"
+      }
+    },
+    {
+      "type": "bundle",
+      "slug": "shimo",
+      "name": "Shimo",
+      "description": "An immersive bilingual reading workspace for books, poetry and study notes in Tengen, with Shimo reading Skills shipped inside the reader plugin.",
+      "version": "0.1.0",
+      "configVersion": 1,
+      "license": "Apache-2.0",
+      "author": "Tengen",
+      "category": "Education",
+      "categoryI18n": {
+        "zh": "学习",
+        "en": "Education"
+      },
+      "tags": [
+        "reading",
+        "poetry",
+        "pdf",
+        "pinyin",
+        "notes",
+        "bilingual"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "拾墨",
+            "description": "在 Tengen 中沉浸式阅读书籍与诗歌，划选内容即可提问、解析、标注拼音并保存阅读记录。",
+            "tags": [
+              "阅读",
+              "诗歌",
+              "PDF",
+              "拼音",
+              "笔记",
+              "中英文"
+            ]
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/bundles/shimo"
+      },
+      "config": {
+        "members": [
+          {
+            "type": "plugin",
+            "slug": "shimo-reader",
+            "source": {
+              "path": "abilities/plugins/shimo"
+            },
+            "version": "0.1.0",
+            "releases": [
+              {
+                "version": "0.1.0",
+                "minAppVersion": "0.1.0",
+                "pluginApiVersion": "^2.1.0",
+                "permissions": [
+                  "ui.slot.workspace-view",
+                  "ui.slot.activity-tab",
+                  "ui.file-explorer.context-menu",
+                  "agent.skills.control",
+                  "fs.write",
+                  "storage.read",
+                  "storage.write",
+                  "ai.models.list",
+                  "ai.complete",
+                  "ai.ocr.recognize"
+                ],
+                "commands": [],
+                "artifact": {
+                  "url": "https://github.com/tengen-agent/tengen-plugin-shimo/releases/download/v0.1.0/shimo-reader-0.1.0.tengenpkg",
+                  "sha256": "453e90a307400b89e38f0b3afcc07bafa859ea49297d867439b424fbe4f118a3"
+                }
+              }
+            ]
+          },
+          {
+            "type": "skill",
+            "slug": "pdf",
+            "source": {
+              "path": "abilities/skills/pdf"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "bundle",
+      "slug": "cloudflare-developer-platform",
+      "name": "Cloudflare Developer Platform",
+      "description": "Build, review, deploy and operate Cloudflare projects with official guidance, live documentation and optional account access.",
+      "version": "0.1.0",
+      "configVersion": 1,
+      "license": "Apache-2.0",
+      "author": "Cloudflare / Tengen",
+      "category": "Development",
+      "categoryI18n": {
+        "zh": "开发",
+        "en": "Development"
+      },
+      "tags": [
+        "cloudflare",
+        "workers",
+        "wrangler",
+        "documentation",
+        "api"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "Cloudflare 开发平台",
+            "description": "把官方平台知识、Wrangler 实践、Workers 审查、实时文档和可选账号授权组合起来，用 Tengen 开发并运维 Cloudflare 项目。",
+            "tags": [
+              "Cloudflare",
+              "Workers",
+              "Wrangler",
+              "开发文档",
+              "账号操作"
+            ]
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/bundles/cloudflare-developer-platform"
+      },
+      "config": {
+        "members": [
+          {
+            "type": "skill",
+            "slug": "cloudflare",
+            "source": {
+              "path": "abilities/skills/cloudflare"
+            }
+          },
+          {
+            "type": "skill",
+            "slug": "wrangler",
+            "source": {
+              "path": "abilities/skills/wrangler"
+            }
+          },
+          {
+            "type": "skill",
+            "slug": "workers-best-practices",
+            "source": {
+              "path": "abilities/skills/workers-best-practices"
+            }
+          },
+          {
+            "type": "mcp",
+            "slug": "cloudflare-docs",
+            "source": {
+              "path": "abilities/mcp/cloudflare-docs"
+            }
+          },
+          {
+            "type": "mcp",
+            "slug": "cloudflare-api",
+            "source": {
+              "path": "abilities/mcp/cloudflare-api"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "skill",
+      "slug": "xlsx",
+      "name": "Spreadsheet Toolkit",
+      "description": "Create, read, analyze, edit, repair and validate spreadsheets (.xlsx/.xlsm/.csv/.tsv) without format loss, with first-class Chinese/CJK support.",
+      "version": "2.0.0",
+      "configVersion": 1,
+      "license": "Apache-2.0",
+      "category": "Documents",
+      "categoryI18n": {
+        "zh": "文档",
+        "en": "Documents"
+      },
+      "tags": [
+        "spreadsheet",
+        "excel",
+        "csv",
+        "data"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "表格工具箱",
+            "description": "创建、读取、分析、编辑与修复表格文件，保留透视表、宏、图表与格式，中文场景一等支持。"
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/skills/xlsx"
+      }
+    },
+    {
+      "type": "skill",
+      "slug": "docx",
+      "name": "Word Document Toolkit",
+      "description": "Create, edit, fill, reformat and convert Word documents with zero format loss via an OpenXML-level Python toolchain.",
+      "version": "2.0.0",
+      "configVersion": 1,
+      "license": "Apache-2.0",
+      "category": "Documents",
+      "categoryI18n": {
+        "zh": "文档",
+        "en": "Documents"
+      },
+      "tags": [
+        "word",
+        "docx",
+        "document",
+        "template"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "Word 文档工具箱",
+            "description": "在 OpenXML 层原地编辑 Word 文档，样式、页眉页脚、编号与修订原样保留，支持中文公文排版。"
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/skills/docx"
+      }
+    },
+    {
+      "type": "skill",
+      "slug": "pdf",
+      "name": "PDF Toolkit",
+      "description": "Read, create and review PDFs where layout matters, verifying output by rendering pages instead of trusting the text layer.",
+      "version": "1.0.0",
+      "configVersion": 1,
+      "license": "Apache-2.0",
+      "category": "Documents",
+      "categoryI18n": {
+        "zh": "文档",
+        "en": "Documents"
+      },
+      "tags": [
+        "pdf",
+        "document",
+        "render"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "PDF 工具箱",
+            "description": "读取、生成与审阅 PDF，通过渲染页面确认最终版式，而不是只看文本抽取结果。"
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/skills/pdf"
+      }
+    },
+    {
+      "type": "skill",
+      "slug": "remotion-best-practices",
+      "name": "Remotion Best Practices",
+      "description": "Domain knowledge for building videos programmatically with Remotion: animation, sequencing, captions, audio, dynamic duration and rendering.",
+      "version": "1.0.0",
+      "configVersion": 1,
+      "category": "Development",
+      "categoryI18n": {
+        "zh": "开发",
+        "en": "Development"
+      },
+      "tags": [
+        "remotion",
+        "video",
+        "react",
+        "animation"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "Remotion 最佳实践",
+            "description": "用 React/TypeScript 编写视频的领域知识：动画、镜头编排、字幕、音频、动态时长与渲染。"
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/skills/remotion-best-practices"
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "xiaohongshu",
+      "name": "Xiaohongshu Accounts",
+      "description": "Manage multiple Xiaohongshu accounts and run built-in MCP tasks concurrently through the account selected for each task.",
+      "version": "0.1.0",
+      "configVersion": 1,
+      "license": "Apache-2.0",
+      "author": "Tengen / xpzouying",
+      "category": "Social",
+      "categoryI18n": {
+        "zh": "社交",
+        "en": "Social"
+      },
+      "tags": [
+        "xiaohongshu",
+        "rednote",
+        "social",
+        "content",
+        "automation"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "小红书账号",
+            "description": "在 Tengen 中管理多个小红书账号，Agent 可自动选择账号并同时执行内置 MCP 任务。"
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/plugins/xiaohongshu"
+      },
+      "releases": [
+        {
+          "version": "0.1.0",
+          "minAppVersion": "0.1.0",
+          "pluginApiVersion": "^2.0.0",
+          "permissions": [
+            "agent.mcp.control",
+            "ui.slot.ability-detail",
+            "ui.slot.workspace-view",
+            "storage.read",
+            "storage.write",
+            "secrets.read",
+            "secrets.write",
+            "network.fetch"
+          ],
+          "commands": [],
+          "artifact": {
+            "url": "https://github.com/tengen-agent/tengen-plugin-xiaohongshu/releases/download/v0.1.0/xiaohongshu-0.1.0.tengenpkg",
+            "sha256": "ef263ba8c2aa537b9723553efb76d8ada90ec1df446110b0eb4e08702c74c3ee"
+          }
+        }
+      ]
+    },
+    {
+      "type": "mcp",
+      "slug": "x-api-mcp",
+      "name": "X API",
+      "description": "Search X posts, users, trends and news through the official hosted X API MCP server.",
+      "version": "1.0.0",
+      "configVersion": 1,
+      "author": "X Developer Platform",
+      "category": "Social",
+      "categoryI18n": {
+        "zh": "社交",
+        "en": "Social"
+      },
+      "tags": [
+        "x",
+        "twitter",
+        "social",
+        "search",
+        "news",
+        "api"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "X API",
+            "description": "通过官方托管的 X API MCP 服务搜索帖子、用户、趋势和新闻。"
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/mcp/x-api-mcp"
+      }
+    },
+    {
+      "type": "mcp",
+      "slug": "deed-page",
+      "name": "deed.page",
+      "description": "Publish HTML pages and small static sites that Tengen builds to a public URL, then update or delete them. No account or API key needed.",
+      "version": "1.0.1",
+      "configVersion": 1,
+      "author": "Avatar 8 LLC / @f-o-x11",
+      "category": "Development",
+      "categoryI18n": {
+        "zh": "开发",
+        "en": "Development"
+      },
+      "tags": [
+        "deed-page",
+        "publishing",
+        "static-hosting",
+        "html",
+        "remote-mcp"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "deed.page",
+            "description": "把 Tengen 生成的 HTML 页面和小型静态站点发布到公开地址，之后可更新或删除。无需账号或 API Key。",
+            "tags": [
+              "deed.page",
+              "发布",
+              "静态托管",
+              "HTML",
+              "远端 MCP"
+            ]
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/mcp/deed-page"
+      }
+    },
+    {
+      "type": "bundle",
+      "slug": "zhihu-research",
+      "name": "Zhihu Research",
+      "description": "Ask Tengen to research Zhihu experiences and current discussions, compare viewpoints and return source links.",
+      "version": "0.1.0",
+      "configVersion": 1,
+      "author": "Tengen / Klarkxy",
+      "category": "Social",
+      "categoryI18n": {
+        "zh": "社交",
+        "en": "Social"
+      },
+      "tags": [
+        "zhihu",
+        "research",
+        "search",
+        "chinese-community"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "知乎调研",
+            "description": "让 Tengen 帮你调研知乎口碑与热点讨论，整理不同观点，并附上可核查的来源链接。",
+            "tags": [
+              "知乎",
+              "调研",
+              "搜索",
+              "中文社区"
+            ]
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/bundles/zhihu-research"
+      },
+      "config": {
+        "members": [
+          {
+            "type": "skill",
+            "slug": "zhihu-search",
+            "source": {
+              "path": "abilities/skills/zhihu-search"
+            }
+          },
+          {
+            "type": "mcp",
+            "slug": "zhihu-search-mcp",
+            "source": {
+              "path": "abilities/mcp/zhihu-search-mcp"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "type": "plugin",
+      "slug": "tengen-tihu",
+      "name": "Pelican Ride",
+      "description": "A bicycle-riding pelican mini game in the activity panel. Chat with the AI to change its speed, make it jump, ring the bell or switch between day, dusk, night and rain.",
+      "version": "0.1.0",
+      "configVersion": 1,
+      "license": "Apache-2.0",
+      "author": "Tengen",
+      "category": "Entertainment",
+      "categoryI18n": {
+        "zh": "娱乐",
+        "en": "Entertainment"
+      },
+      "tags": [
+        "game",
+        "pelican",
+        "animation",
+        "fun"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "鹈鹕骑车",
+            "description": "活动面板里骑自行车的鹈鹕小游戏。和 AI 对话即可调速度、让它跳跃、按铃铛，或切换白天、黄昏、天黑与下雨场景。",
+            "tags": [
+              "游戏",
+              "鹈鹕",
+              "动画",
+              "趣味"
+            ]
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/plugins/tengen-tihu"
+      },
+      "releases": [
+        {
+          "version": "0.1.0",
+          "minAppVersion": "0.1.0",
+          "pluginApiVersion": "^2.0.0",
+          "permissions": [
+            "ui.slot.activity-tab",
+            "agent.tools.register",
+            "agent.toolHandler.execute"
+          ],
+          "commands": [],
+          "artifact": {
+            "url": "https://github.com/tengen-agent/tengen-plugin-tihu/releases/download/v0.1.0/tengen-tihu-0.1.0.tengenpkg",
+            "sha256": "da10878d9e8ee71b5e671e9d502d515b154393f209bc05b70f08a90852c0fa58"
+          }
+        }
+      ]
+    },
+    {
+      "type": "plugin",
+      "slug": "build-apple-apps",
+      "name": "Build Apple Apps",
+      "description": "Bring a live iOS Simulator into the activity panel so the AI can build, install and launch your app while you watch and use it, with a built-in SwiftUI development guide.",
+      "version": "0.1.0",
+      "configVersion": 1,
+      "license": "Apache-2.0",
+      "author": "Tengen",
+      "category": "Development",
+      "categoryI18n": {
+        "zh": "开发",
+        "en": "Development"
+      },
+      "tags": [
+        "ios",
+        "swiftui",
+        "xcode",
+        "simulator",
+        "apple"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "构建 Apple App",
+            "description": "把实时的 iOS 模拟器放进活动面板，AI 构建、安装、启动你的 App，你可以实时查看和操作，内置 SwiftUI 开发指南。",
+            "tags": [
+              "iOS",
+              "SwiftUI",
+              "Xcode",
+              "模拟器",
+              "Apple"
+            ]
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/plugins/build-apple-apps"
+      },
+      "releases": [
+        {
+          "version": "0.1.0",
+          "minAppVersion": "0.1.0",
+          "pluginApiVersion": "^2.0.0",
+          "permissions": [
+            "ui.slot.activity-tab",
+            "ui.slot.workspace-view",
+            "agent.command.spawn",
+            "agent.skills.control",
+            "agent.session.read",
+            "fs.read",
+            "storage.read",
+            "storage.write",
+            "shell.openExternal"
+          ],
+          "commands": [
+            "npx"
+          ],
+          "artifact": {
+            "url": "https://github.com/tengen-agent/tengen-plugin-build-apple-apps/releases/download/v0.1.0/build-apple-apps-0.1.0.tengenpkg",
+            "sha256": "c99cef54b06c65e4b37a536b6a32a723ae9fc43392bda576d6f74b7c69b91d0d"
+          }
+        }
+      ]
+    },
+    {
+      "type": "plugin",
+      "slug": "gh-workbench",
+      "name": "GitHub Workbench",
+      "description": "See every PR and issue waiting on you across your GitHub repos, then hand one to the AI with full context in one click: review, fix CI, triage or draft a reply.",
+      "version": "0.1.0",
+      "configVersion": 1,
+      "license": "Apache-2.0",
+      "author": "Tengen",
+      "category": "Development",
+      "categoryI18n": {
+        "zh": "开发",
+        "en": "Development"
+      },
+      "tags": [
+        "github",
+        "pull request",
+        "code review",
+        "issues",
+        "ci",
+        "triage"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "GitHub 工作台",
+            "description": "一页看清所有仓库里等你处理的 PR 和 Issue，一键带着完整上下文交给 AI：审查、修 CI、分诊或起草回复。",
+            "tags": [
+              "GitHub",
+              "PR",
+              "代码审查",
+              "Issue",
+              "CI",
+              "分诊"
+            ]
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/plugins/gh-workbench"
+      },
+      "releases": [
+        {
+          "version": "0.1.0",
+          "minAppVersion": "0.1.0",
+          "pluginApiVersion": "^2.12.0",
+          "permissions": [
+            "ui.slot.workspace-view",
+            "ui.slot.activity-tab",
+            "ui.slot.global",
+            "agent.command.run",
+            "agent.session.write",
+            "agent.tools.register",
+            "agent.toolHandler.execute",
+            "storage.read",
+            "storage.write",
+            "shell.openExternal"
+          ],
+          "commands": [
+            "gh",
+            "git",
+            "find"
+          ],
+          "artifact": {
+            "url": "https://github.com/tengen-agent/tengen-plugin-gh-workbench/releases/download/v0.1.0/gh-workbench-0.1.0.tengenpkg",
+            "sha256": "03208f243534dc058262e587aef97a4fb94be070355896290e2114229f0b06e8"
+          }
+        }
+      ]
+    },
+    {
+      "type": "plugin",
+      "slug": "rea",
+      "name": "REA",
+      "description": "Investigate how any app, binary, website or package works, with every finding kept on a case that cites its evidence.",
+      "version": "0.1.0",
+      "configVersion": 1,
+      "license": "Apache-2.0",
+      "author": "Tengen / REA",
+      "category": "Development",
+      "categoryI18n": {
+        "zh": "开发",
+        "en": "Development"
+      },
+      "tags": [
+        "reverse-engineering",
+        "app-analysis",
+        "binary",
+        "electron",
+        "apk",
+        "evidence"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "REA",
+            "description": "本机逆向任何应用、二进制、网站或资源包，每条结论连同证据留在案件里。",
+            "tags": [
+              "逆向",
+              "应用分析",
+              "二进制",
+              "Electron",
+              "APK",
+              "证据"
+            ]
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/plugins/rea"
+      },
+      "releases": [
+        {
+          "version": "0.1.0",
+          "minAppVersion": "0.1.0",
+          "pluginApiVersion": "^2.4.0",
+          "permissions": [
+            "ui.file-explorer.context-menu",
+            "agent.mcp.control",
+            "agent.tools.register",
+            "agent.toolHandler.execute",
+            "agent.hooks.register",
+            "agent.hookHandler.execute",
+            "agent.skills.control",
+            "agent.command.run",
+            "agent.session.write",
+            "storage.read",
+            "storage.write",
+            "fs.read"
+          ],
+          "commands": [
+            "node",
+            "npm",
+            "java",
+            "rea"
+          ],
+          "artifact": {
+            "url": "https://github.com/tengen-agent/tengen-plugin-rea/releases/download/v0.1.0/rea-0.1.0.tengenpkg",
+            "sha256": "2ff3324aa292bbf0223d57490bf61b84817e2d1cbfb25c72bb3493924281ef89"
+          }
+        }
+      ]
+    },
+    {
+      "type": "plugin",
+      "slug": "ego",
+      "name": "Tengen Ego",
+      "description": "Let the agent use the ego browser — your own logged-in sites included — and make it the default for browser work and web app testing.",
+      "version": "0.1.0",
+      "configVersion": 1,
+      "license": "Apache-2.0",
+      "author": "Tengen",
+      "category": "Browser",
+      "categoryI18n": {
+        "zh": "浏览器",
+        "en": "Browser"
+      },
+      "tags": [
+        "browser",
+        "automation",
+        "testing",
+        "qa",
+        "ego"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "Tengen Ego",
+            "description": "让智能体使用 ego 浏览器（包括你已登录的网站），并让它成为浏览器操作与 Web 应用测试的默认选择。",
+            "tags": [
+              "浏览器",
+              "自动化",
+              "测试",
+              "QA",
+              "ego"
+            ]
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/plugins/ego"
+      },
+      "releases": [
+        {
+          "version": "0.1.0",
+          "minAppVersion": "0.1.0",
+          "pluginApiVersion": "^2.4.0",
+          "permissions": [
+            "agent.skills.control",
+            "agent.systemPrompt.write"
+          ],
+          "commands": [],
+          "artifact": {
+            "url": "https://github.com/tengen-agent/tengen-plugin-ego/releases/download/v0.1.0/ego-0.1.0.tengenpkg",
+            "sha256": "3cd033275bf356d6a670ef4ccc1a5382f2b01ce9432accbf35c12cf40558f7d0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "plugin",
+      "slug": "web-access",
+      "name": "Web Access",
+      "description": "Search the web and read pages or PDFs inside a conversation — free by default, or with your own search and reader keys.",
+      "version": "0.1.0",
+      "configVersion": 1,
+      "license": "Apache-2.0",
+      "author": "Tengen",
+      "category": "Research",
+      "categoryI18n": {
+        "zh": "研究",
+        "en": "Research"
+      },
+      "tags": [
+        "web-search",
+        "search",
+        "fetch",
+        "research",
+        "exa",
+        "brave",
+        "tavily",
+        "deepseek",
+        "searxng"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "网页访问",
+            "description": "在对话里搜索网页、读取页面与 PDF——默认免密钥可用，也可以填自己的搜索与阅读服务密钥。",
+            "tags": [
+              "网页搜索",
+              "搜索",
+              "抓取",
+              "研究",
+              "Exa",
+              "Brave",
+              "Tavily",
+              "DeepSeek",
+              "SearXNG"
+            ]
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/plugins/web-access"
+      },
+      "releases": [
+        {
+          "version": "0.1.0",
+          "minAppVersion": "0.1.0",
+          "pluginApiVersion": "^2.4.0",
+          "permissions": [
+            "agent.tools.register",
+            "agent.toolHandler.execute",
+            "ui.slot.workspace-view",
+            "ui.slot.ability-detail",
+            "storage.read",
+            "storage.write",
+            "secrets.read",
+            "secrets.write",
+            "network.fetch"
+          ],
+          "commands": [],
+          "artifact": {
+            "url": "https://github.com/tengen-agent/tengen-plugin-web-access/releases/download/v0.1.0/web-access-0.1.0.tengenpkg",
+            "sha256": "a50635fbee0497dae780a676af7c8b803fabd53889bba39bbb9aa356b768985c"
+          }
+        }
+      ]
+    },
+    {
+      "type": "plugin",
+      "slug": "tengen-memory",
+      "name": "Memory",
+      "description": "Long-term memory for the AI: preferences, facts and decisions that persist across conversations, plus a daily log and a follow-up checklist, all managed on one page.",
+      "version": "0.1.0",
+      "configVersion": 1,
+      "license": "Apache-2.0",
+      "author": "Tengen",
+      "category": "Productivity",
+      "categoryI18n": {
+        "zh": "效率",
+        "en": "Productivity"
+      },
+      "tags": [
+        "memory",
+        "long-term memory",
+        "context",
+        "notes",
+        "todo"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "记忆",
+            "description": "让 AI 拥有跨对话的长期记忆：偏好、事实与决定会被记住，另有每日日志与待办清单，统一在一个页面管理。",
+            "tags": [
+              "记忆",
+              "长期记忆",
+              "上下文",
+              "笔记",
+              "待办"
+            ]
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/plugins/tengen-memory"
+      },
+      "releases": [
+        {
+          "version": "0.1.0",
+          "minAppVersion": "0.1.0",
+          "pluginApiVersion": "^2.0.0",
+          "permissions": [
+            "ui.slot.workspace-view",
+            "storage.read",
+            "storage.write",
+            "agent.tools.register",
+            "agent.toolHandler.execute",
+            "agent.systemPrompt.write",
+            "agent.hooks.register",
+            "agent.hookHandler.execute",
+            "ai.complete"
+          ],
+          "commands": [],
+          "artifact": {
+            "url": "https://github.com/tengen-agent/tengen-plugin-memory/releases/download/v0.1.0/tengen-memory-0.1.0.tengenpkg",
+            "sha256": "aa3839b20ee459752545073529ec0a41f7b1d4c8f0ddd671ebb394c60b86457c"
+          }
+        }
+      ]
+    },
+    {
+      "type": "plugin",
+      "slug": "tengen-generative-ui",
+      "name": "Tengen Generative UI",
+      "description": "Lets the AI answer with interactive views: forms, quick replies, KPI cards, tables, Chart.js charts and layouts that match the app, plus custom HTML in a secure sandbox.",
+      "version": "0.1.0",
+      "configVersion": 1,
+      "license": "Apache-2.0",
+      "author": "Tengen",
+      "category": "Productivity",
+      "categoryI18n": {
+        "zh": "效率",
+        "en": "Productivity"
+      },
+      "tags": [
+        "generative ui",
+        "forms",
+        "charts",
+        "dashboard",
+        "html"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "Tengen生成式UI",
+            "description": "让 AI 用可交互的界面回答：表单、快捷回复、指标卡、表格、Chart.js 图表与布局，风格与应用一致；也能在安全沙箱中运行自定义 HTML。",
+            "tags": [
+              "生成式UI",
+              "表单",
+              "图表",
+              "看板",
+              "HTML"
+            ]
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/plugins/tengen-generative-ui"
+      },
+      "releases": [
+        {
+          "version": "0.1.0",
+          "minAppVersion": "0.1.0",
+          "pluginApiVersion": "^2.0.0",
+          "permissions": [
+            "ui.slot.tool-call",
+            "agent.tools.register",
+            "agent.toolHandler.execute",
+            "agent.systemPrompt.write",
+            "agent.session.write",
+            "storage.read",
+            "storage.write"
+          ],
+          "commands": [],
+          "artifact": {
+            "url": "https://github.com/tengen-agent/tengen-plugin-generative-ui/releases/download/v0.1.0/tengen-generative-ui-0.1.0.tengenpkg",
+            "sha256": "8412830b89427dfa3944103c92cb50b6c7772b515eeea1a5b524ee0ecca34011"
+          }
+        }
+      ]
+    },
+    {
+      "type": "plugin",
+      "slug": "generation-speed",
+      "name": "Tengen Reply HUD",
+      "description": "A heads-up line under the latest reply: live generation speed (tok/s) and the sources used this turn, with first-token latency, a speed trend, token usage and a copyable source list one click away.",
+      "version": "0.1.0",
+      "configVersion": 1,
+      "license": "Apache-2.0",
+      "author": "Tengen",
+      "category": "Productivity",
+      "categoryI18n": {
+        "zh": "效率",
+        "en": "Productivity"
+      },
+      "tags": [
+        "hud",
+        "speed",
+        "tokens per second",
+        "sources",
+        "citations",
+        "latency",
+        "usage"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "Tengen 回复增强 HUD",
+            "description": "最新一轮回复下方的信息条：实时生成速度（tok/s）与本轮来源，点开可看首字延迟、速度走势、token 用量和可复制的来源清单。",
+            "tags": [
+              "HUD",
+              "生成速度",
+              "来源",
+              "引用",
+              "首字延迟",
+              "用量"
+            ]
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/plugins/generation-speed"
+      },
+      "releases": [
+        {
+          "version": "0.1.0",
+          "minAppVersion": "0.1.0",
+          "pluginApiVersion": "^2.12.0",
+          "permissions": [
+            "ui.slot.turn-card",
+            "agent.session.read",
+            "shell.openExternal",
+            "network.fetch"
+          ],
+          "commands": [],
+          "artifact": {
+            "url": "https://github.com/tengen-agent/tengen-plugin-generation-speed/releases/download/v0.1.0/generation-speed-0.1.0.tengenpkg",
+            "sha256": "d53c586d5c6c4c310572455a3b3ee5e7dd197f0b74d31c6b3b78c2f342b0ff37"
+          }
+        }
+      ]
+    },
+    {
+      "type": "plugin",
+      "slug": "chart-renderer",
+      "name": "Chart Renderer",
+      "description": "Let the AI turn your data into bar, line, pie and other charts right in the conversation, with up to four charts side by side and PNG export.",
+      "version": "0.1.0",
+      "configVersion": 1,
+      "license": "Apache-2.0",
+      "author": "Tengen",
+      "category": "Productivity",
+      "categoryI18n": {
+        "zh": "效率",
+        "en": "Productivity"
+      },
+      "tags": [
+        "chart",
+        "visualization",
+        "chart.js",
+        "data"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "图表渲染",
+            "description": "让 AI 把你的数据画成柱状图、折线图、饼图等图表，直接显示在对话里，可并排最多四张并导出 PNG。",
+            "tags": [
+              "图表",
+              "可视化",
+              "数据",
+              "Chart.js"
+            ]
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/plugins/chart-renderer"
+      },
+      "releases": [
+        {
+          "version": "0.1.0",
+          "minAppVersion": "0.1.0",
+          "pluginApiVersion": "^2.0.0",
+          "permissions": [
+            "ui.slot.tool-call",
+            "agent.skills.control",
+            "agent.tools.register",
+            "agent.toolHandler.execute"
+          ],
+          "commands": [],
+          "artifact": {
+            "url": "https://github.com/tengen-agent/tengen-plugin-chart-renderer/releases/download/v0.1.0/chart-renderer-0.1.0.tengenpkg",
+            "sha256": "eca36b6679c7220579b1d899f55df974c7522ba65c9fdf9bad37fb311e645fae"
+          }
+        }
+      ]
+    },
+    {
+      "type": "plugin",
+      "slug": "side-chat",
+      "name": "Side Chat",
+      "description": "Ask quick questions about the current conversation in a side panel while the agent keeps working — no interruptions, no tools, your own models.",
+      "version": "0.1.0",
+      "configVersion": 1,
+      "license": "Apache-2.0",
+      "author": "Tengen",
+      "category": "Productivity",
+      "categoryI18n": {
+        "zh": "效率",
+        "en": "Productivity"
+      },
+      "tags": [
+        "side chat",
+        "btw",
+        "questions",
+        "context",
+        "conversation"
+      ],
+      "detail": {
+        "i18n": {
+          "zh": {
+            "name": "侧聊",
+            "description": "在侧边面板里就当前对话快速提问，Agent 照常工作——不打断、不调用工具、用你自己的模型。",
+            "tags": [
+              "侧聊",
+              "旁路提问",
+              "问答",
+              "上下文",
+              "对话"
+            ]
+          }
+        }
+      },
+      "source": {
+        "path": "abilities/plugins/side-chat"
+      },
+      "releases": [
+        {
+          "version": "0.1.0",
+          "minAppVersion": "0.1.0",
+          "pluginApiVersion": "^2.17.0",
+          "permissions": [
+            "ui.slot.activity-tab",
+            "ui.slot.header-action",
+            "agent.session.read",
+            "agent.session.write",
+            "ai.complete",
+            "storage.read",
+            "storage.write"
+          ],
+          "commands": [],
+          "artifact": {
+            "url": "https://github.com/tengen-agent/tengen-plugin-side-chat/releases/download/v0.1.0/side-chat-0.1.0.tengenpkg",
+            "sha256": "3d95f9cc75376ca62d2d1c7f8ae06a5e9c735d6a44dc661b385d75403a9ccfda"
+          }
+        }
+      ]
+    }
+  ],
+  "marketplaceVersion": "0.1.0"
+}
