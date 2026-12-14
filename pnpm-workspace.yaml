@@ -1,0 +1,3 @@
+packages: []
+nodeLinker: isolated
+strictDepBuilds: true

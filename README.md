@@ -8,7 +8,7 @@ Tengen Desktop reads `.tengen/marketplace.json` (Schema v3) from the `gh-pages` 
 
 ## Release checks
 
-Bump `marketplaceVersion` whenever the distribution archive changes. Keep existing plugin releases immutable. From this repository, run `bun scripts/validate-marketplace.mjs ../tengen "$(git rev-parse origin/gh-pages)"` with a prepared Desktop checkout. The check uses the Desktop parser, resolves bundle members, and downloads every referenced plugin to verify SHA-256 without executing it. Wait for validation on `main` before fast-forwarding `gh-pages` to that exact commit.
+Bump `marketplaceVersion` whenever the distribution archive changes. Keep existing plugin releases immutable. Use Node.js 24.24.0 and pnpm 12.29.0. From this repository, run `pnpm install --frozen-lockfile --ignore-scripts`, `pnpm run test`, then `pnpm run validate ../tengen "$(git rev-parse origin/gh-pages)"` against the Desktop commit pinned in the validation workflow. The Desktop checkout requires no dependency installation. The check uses the Desktop parser, resolves bundle members, and downloads every referenced plugin to verify SHA-256 without executing it. Wait for validation on `main` before fast-forwarding `gh-pages` to that exact commit.
 
 ## Standalone Plugin Repositories
 

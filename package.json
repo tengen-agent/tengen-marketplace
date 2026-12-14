@@ -1,0 +1,18 @@
+{
+  "name": "tengen-marketplace",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.29.0",
+  "engines": { "node": "24.24.0" },
+  "scripts": {
+    "test": "vp test --run scripts/validate-marketplace.test.mjs",
+    "validate": "node scripts/validate-marketplace.mjs"
+  },
+  "devDependencies": {
+    "adm-zip": "0.5.18",
+    "vite": "npm:@voidzero-dev/vite-plus-core@8.4.2000",
+    "vite-plus": "1.10.0",
+    "vitest": "5.1.2",
+    "zod": "4.6.7"
+  }
+}

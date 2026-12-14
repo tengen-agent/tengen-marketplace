@@ -28,14 +28,23 @@ jobs:
           sparse-checkout: |
             /apps/desktop/src/main/abilities/open-marketplace/
             /apps/desktop/src/main/mcp-config-validation.ts
-      - uses: oven-sh/setup-bun@v2
+      - uses: actions/setup-node@v6
         with:
-          bun-version: 1.3.14
-      - name: Install parser dependencies only
-        working-directory: desktop
-        run: bun add --ignore-scripts --exact zod@4.6.7 adm-zip@0.5.18
+          node-version-file: market/package.json
+          package-manager-cache: false
+      - uses: pnpm/action-setup@v6
+        with:
+          package_json_file: market/package.json
+      - name: Install frozen validator dependencies
+        working-directory: market
+        run: pnpm install --frozen-lockfile --ignore-scripts
+      - name: Test validator contracts
+        working-directory: market
+        env:
+          DESKTOP_ROOT: ../desktop
+        run: pnpm run test
       - name: Validate catalog, version and published packages
         working-directory: market
         env:
           BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
-        run: bun scripts/validate-marketplace.mjs ../desktop "$BASE"
+        run: pnpm run validate ../desktop "$BASE"
