@@ -1,0 +1,41 @@
+name: Validate marketplace
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, gh-pages]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: market
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: tengen-agent/tengen
+          ref: 56d2e36aa79a31ae0e99d08e368bb49736f72b72
+          path: desktop
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /apps/desktop/src/main/abilities/open-marketplace/
+            /apps/desktop/src/main/mcp-config-validation.ts
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.3.14
+      - name: Install parser dependencies only
+        working-directory: desktop
+        run: bun add --ignore-scripts --exact zod@4.6.7 adm-zip@0.5.18
+      - name: Validate catalog, version and published packages
+        working-directory: market
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: bun scripts/validate-marketplace.mjs ../desktop "$BASE"

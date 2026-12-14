@@ -6,6 +6,10 @@ Official ability marketplace index and static distribution repository for [Tenge
 
 Tengen Desktop reads `.tengen/marketplace.json` (Schema v3) from the `gh-pages` branch. Each marketplace plugin lives in its own standalone repository under `tengen-agent` and publishes immutable `.tengenpkg` GitHub Releases verified by SHA-256.
 
+## Release checks
+
+Bump `marketplaceVersion` whenever the distribution archive changes. Keep existing plugin releases immutable. From this repository, run `bun scripts/validate-marketplace.mjs ../tengen "$(git rev-parse origin/gh-pages)"` with a prepared Desktop checkout. The check uses the Desktop parser, resolves bundle members, and downloads every referenced plugin to verify SHA-256 without executing it. Wait for validation on `main` before fast-forwarding `gh-pages` to that exact commit.
+
 ## Standalone Plugin Repositories
 
 - [`tengen-agent/tengen-plugin-chinese-chess`](https://github.com/tengen-agent/tengen-plugin-chinese-chess) (`chinese-chess` v0.1.0)
