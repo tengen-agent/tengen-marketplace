@@ -1068,7 +1068,7 @@
       "slug": "tengen-memory",
       "name": "Memory",
       "description": "Long-term memory for the AI: preferences, facts and decisions that persist across conversations, plus a daily log and a follow-up checklist, all managed on one page.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "configVersion": 1,
       "license": "Apache-2.0",
       "author": "Tengen",
@@ -1122,6 +1122,27 @@
           "artifact": {
             "url": "https://github.com/tengen-agent/tengen-plugin-memory/releases/download/v0.1.0/tengen-memory-0.1.0.tengenpkg",
             "sha256": "aa3839b20ee459752545073529ec0a41f7b1d4c8f0ddd671ebb394c60b86457c"
+          }
+        },
+        {
+          "version": "0.1.1",
+          "minAppVersion": "0.1.0",
+          "pluginApiVersion": "^2.0.0",
+          "permissions": [
+            "ui.slot.workspace-view",
+            "storage.read",
+            "storage.write",
+            "agent.tools.register",
+            "agent.toolHandler.execute",
+            "agent.systemPrompt.write",
+            "agent.hooks.register",
+            "agent.hookHandler.execute",
+            "ai.complete"
+          ],
+          "commands": [],
+          "artifact": {
+            "url": "https://github.com/tengen-agent/tengen-plugin-memory/releases/download/v0.1.1/tengen-memory-0.1.1.tengenpkg",
+            "sha256": "00c8453bd4177caaf00af0dfdf1314d4045b60d8fff4ac3e22c4f7b2f7893462"
           }
         }
       ]
@@ -1366,5 +1387,5 @@
       ]
     }
   ],
-  "marketplaceVersion": "0.1.1"
+  "marketplaceVersion": "0.1.2"
 }

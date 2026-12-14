@@ -29,7 +29,7 @@ Bump `marketplaceVersion` whenever the distribution archive changes. Keep existi
 - [`tengen-agent/tengen-plugin-shimo`](https://github.com/tengen-agent/tengen-plugin-shimo) (`shimo-reader` v0.1.0)
 - [`tengen-agent/tengen-plugin-side-chat`](https://github.com/tengen-agent/tengen-plugin-side-chat) (`side-chat` v0.1.0)
 - [`tengen-agent/tengen-plugin-generative-ui`](https://github.com/tengen-agent/tengen-plugin-generative-ui) (`tengen-generative-ui` v0.1.0)
-- [`tengen-agent/tengen-plugin-memory`](https://github.com/tengen-agent/tengen-plugin-memory) (`tengen-memory` v0.1.0)
+- [`tengen-agent/tengen-plugin-memory`](https://github.com/tengen-agent/tengen-plugin-memory) (`tengen-memory` v0.1.1)
 - [`tengen-agent/tengen-plugin-tihu`](https://github.com/tengen-agent/tengen-plugin-tihu) (`tengen-tihu` v0.1.0)
 - [`tengen-agent/tengen-plugin-web-access`](https://github.com/tengen-agent/tengen-plugin-web-access) (`web-access` v0.1.0)
 - [`tengen-agent/tengen-plugin-xiaohongshu`](https://github.com/tengen-agent/tengen-plugin-xiaohongshu) (`xiaohongshu` v0.1.0)
